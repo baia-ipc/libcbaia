@@ -36,6 +36,7 @@
 #include "outfiles.h"
 #include "progress.h"
 #include "reads-reader.h"
+#include "read-metadata.h"
 #include "edit-distance.h"
 #include "minknow-metadata.h"
 #include "numutils.h"
@@ -419,6 +420,7 @@ static test_group_t test_groups[] = {
   {'S', "SAM tags", sam_tags_test, NULL, false},
   {'A', "SAM header", NULL, sam_header_test, false},
   {'j', "MinKNOW read metadata", minknow_metadata_test, NULL, false},
+  {'J', "read title metadata", read_metadata_test, NULL, false},
   {'d', "reads reader (FASTQ or BAM)", NULL, reads_reader_test, false},
   {'t', "output files", NULL, outfiles_test, false},
   {'w', "barcode whitelist", NULL, whitelist_test, false},
